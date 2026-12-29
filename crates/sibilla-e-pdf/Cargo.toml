@@ -1,0 +1,16 @@
+[package]
+name = "sibilla-e-pdf"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+sibilla-e-schema = { path = "../sibilla-e-schema" }
+lopdf.workspace = true
+sibilla-e-common-features = { path = "../sibilla-e-common-features" }
+url = "2"
+jpeg-decoder = { version = "0.3.2", default-features = false }
+
+[dev-dependencies]
+anyhow.workspace = true
